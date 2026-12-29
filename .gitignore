@@ -1,0 +1,5 @@
+/target
+/dist
+apps/MacSweepApp/.build
+.DS_Store
+*.swp

@@ -1,0 +1,12 @@
+[package]
+name = "macsweep-tui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+crossterm.workspace = true
+macsweep-core = { path = "../macsweep-core" }
+macsweep-rules = { path = "../macsweep-rules" }
+ratatui.workspace = true
